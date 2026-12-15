@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA — Студия дизайна интерьера под ключ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">AURA<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#portfolio">Проекты</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#calc">Калькулятор</a></li>
+        <li><a href="#stages">Этапы</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+      <a href="#calc" class="btn-outline">Рассчитать стоимость</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="badge">Дизайн-проекты квартир и домов под ключ</div>
+        <h1>Создаём интерьеры, в которых хочется жить каждый день</h1>
+        <p>Продуманная планировка, фотореалистичная 3D-визуализация, точная смета материалов и авторский надзор до финального декора.</p>
+        <div class="hero-actions">
+          <a href="#contacts" class="btn-primary">Обсудить проект</a>
+          <a href="#portfolio" class="btn-outline">Смотреть проекты</a>
+        </div>
+        <div class="stats">
+          <div><div class="stat-num">140+</div><div class="stat-label">реализованных объектов</div></div>
+          <div><div class="stat-num">14 дней</div><div class="stat-label">на дизайн-проект</div></div>
+          <div><div class="stat-num">100%</div><div class="stat-label">соблюдение бюджета</div></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="visual-box">
+          <div class="visual-top"><span class="visual-pill">Флагманский кейс</span><span style="color:var(--muted);font-size:12px;">2026</span></div>
+          <div class="visual-tag">ЖК «Симфония» • 94 м² • Современный минимализм</div>
+        </div>
+        <div class="card-grid">
+          <div class="mini-item"><strong>3D-визуализация</strong><span>Фотореалистичные ракурсы всех комнат</span></div>
+          <div class="mini-item"><strong>Рабочие чертежи</strong><span>Полный комплект для строительной бригады</span></div>
+          <div class="mini-item"><strong>Комплектация</strong><span>Подбор мебели и света со скидками до 20%</span></div>
+          <div class="mini-item"><strong>Авторский надзор</strong><span>Контроль соответствия ремонта проекту</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Реализованные проекты</h2>
+          <p class="section-sub">Примеры квартир и загородных резиденций с реализацией по 3D-эскизам</p>
+        </div>
+        <div class="filter-tabs">
+          <button class="tab-btn active" onclick="filterProjects('all', this)">Все объекты</button>
+          <button class="tab-btn" onclick="filterProjects('flat', this)">Квартиры</button>
+          <button class="tab-btn" onclick="filterProjects('house', this)">Загородные дома</button>
+        </div>
+      </div>
+      <div class="grid-3" id="projects-grid">
+        <article class="project-card" data-type="flat">
+          <div class="project-cover cover-1"><span class="visual-pill" style="width:fit-content;">Квартира • 86 м²</span><span style="font-size:13px;color:var(--muted);">Срок разработки: 16 дней</span></div>
+          <div class="project-body">
+            <div class="project-meta"><span>ЖК «Резиденция»</span><span>•</span><span>Неоклассика</span></div>
+            <h3>Трёхкомнатная квартира для семьи</h3>
+            <p>Объединили кухню и гостиную, организовали мастер-спальню с гардеробной и скрытыми системами хранения.</p>
+          </div>
+        </article>
+        <article class="project-card" data-type="house">
+          <div class="project-cover cover-2"><span class="visual-pill" style="width:fit-content;">Коттедж • 210 м²</span><span style="font-size:13px;color:var(--muted);">Срок разработки: 24 дня</span></div>
+          <div class="project-body">
+            <div class="project-meta"><span>КП «Лесной берег»</span><span>•</span><span>Эко-минимализм</span></div>
+            <h3>Двухэтажный дом с панорамным остеклением</h3>
+            <p>Натуральный шпон, керамогранит под сланец, сценарии тёплого освещения и терраса с зоной отдыха.</p>
+          </div>
+        </article>
+        <article class="project-card" data-type="flat">
+          <div class="project-cover cover-3"><span class="visual-pill" style="width:fit-content;">Апартаменты • 54 м²</span><span style="font-size:13px;color:var(--muted);">Срок разработки: 12 дней</span></div>
+          <div class="project-body">
+            <div class="project-meta"><span>ЖК «Акварель»</span><span>•</span><span>Современный стиль</span></div>
+            <h3>Евродвушка под сдачу и жизнь</h3>
+            <p>Зонирование стеклянной перегородкой, износостойкие материалы и полная комплектация мебелью за 3 недели.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Форматы работы</h2>
+          <p class="section-sub">Прозрачная стоимость за квадратный метр без скрытых доплат</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="service-card">
+          <div>
+            <div class="service-price">1 900 ₽ / м²</div>
+            <h3>Планировочное решение</h3>
+            <p>Базовый пакет для грамотного старта ремонта без ошибок в эргономике.</p>
+            <ul class="service-list"><li>Обмерный план помещения</li><li>3 варианта расстановки мебели</li><li>План демонтажа и монтажа стен</li></ul>
+          </div>
+          <a href="#contacts" class="btn-outline" style="text-align:center;">Выбрать тариф</a>
+        </div>
+        <div class="service-card" style="border-color:var(--accent);">
+          <div>
+            <div class="service-price">3 800 ₽ / м² • Популярный</div>
+            <h3>Полный дизайн-проект</h3>
+            <p>Исчерпывающий комплект визуализаций и чертежей для строительной бригады.</p>
+            <ul class="service-list"><li>Планировка + 3D-визуализация комнат</li><li>Схемы электрики, света и сантехники</li><li>Ведомость отделочных материалов</li></ul>
+          </div>
+          <a href="#contacts" class="btn-primary" style="text-align:center;">Выбрать тариф</a>
+        </div>
+        <div class="service-card">
+          <div>
+            <div class="service-price">5 200 ₽ / м²</div>
+            <h3>Проект под ключ + надзор</h3>
+            <p>Берём на себя закупки, общение с подрядчиками и выезды на стройку.</p>
+            <ul class="service-list"><li>Всё из полного дизайн-проекта</li><li>Комплектация мебелью со скидками</li><li>Еженедельный авторский надзор</li></ul>
+          </div>
+          <a href="#contacts" class="btn-outline" style="text-align:center;">Выбрать тариф</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="calc">
+      <div class="calc-box">
+        <div>
+          <h2 class="section-title">Калькулятор стоимости</h2>
+          <p class="section-sub">Укажите площадь объекта и выберите подходящий формат проекта</p>
+          <div class="range-wrap">
+            <div class="range-header"><span>Площадь помещения</span><span style="color:var(--accent);"><span id="area-val">85</span> м²</span></div>
+            <input type="range" id="area-range" min="30" max="250" value="85" oninput="updateCalc()" />
+          </div>
+          <div class="tariff-select">
+            <button class="tab-btn" onclick="setRate(1900, this)">Планировка (1 900 ₽)</button>
+            <button class="tab-btn active" onclick="setRate(3800, this)">Полный проект (3 800 ₽)</button>
+            <button class="tab-btn" onclick="setRate(5200, this)">Под ключ (5 200 ₽)</button>
+          </div>
+        </div>
+        <div class="calc-result">
+          <div style="font-size:14px;color:var(--muted);">Предварительный расчёт:</div>
+          <div class="calc-total" id="total-price">323 000 ₽</div>
+          <div style="font-size:14px;color:var(--muted);margin-bottom:20px;">Ориентировочный срок: <strong style="color:var(--text);" id="est-days">15 рабочих дней</strong></div>
+          <a href="#contacts" class="btn-primary" style="width:100%;text-align:center;">Зафиксировать расчёт</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="stages">
+      <div class="section-head"><h2 class="section-title">Этапы работы</h2></div>
+      <div class="stages-grid">
+        <div class="stage-card"><div class="stage-num">ЭТАП 01</div><h4>Замер и бриф</h4><p>Выезжаем на объект, делаем точные замеры и фиксируем пожелания по стилю и бюджету.</p></div>
+        <div class="stage-card"><div class="stage-num">ЭТАП 02</div><h4>Планировка</h4><p>Готовим 3 варианта эргономичной расстановки мебели и утверждаем финальный план.</p></div>
+        <div class="stage-card"><div class="stage-num">ЭТАП 03</div><h4>3D-визуализация</h4><p>Создаём фотореалистичные изображения каждой комнаты с реальными материалами и светом.</p></div>
+        <div class="stage-card"><div class="stage-num">ЭТАП 04</div><h4>Чертежи и смета</h4><p>Передаём альбом рабочей документации для строителей и таблицу артикулов материалов.</p></div>
+      </div>
+    </section>
+
+    <section id="contacts">
+      <div class="contact-box">
+        <div>
+          <div class="badge">Бесплатный выезд архитектора</div>
+          <h2 class="section-title" style="margin-bottom:12px;">Обсудим ваш будущий интерьер?</h2>
+          <p class="section-sub">Оставьте контакты — подготовим предварительную смету и подборку референсов под вашу планировку в течение 2 часов.</p>
+        </div>
+        <form class="form-row" onsubmit="event.preventDefault(); alert('Спасибо! Архитектор свяжется с вами в течение 15 минут.');">
+          <input class="form-input" type="text" placeholder="Ваше имя" required />
+          <input class="form-input" type="tel" placeholder="+7 (___) ___-__-__" required />
+          <button class="btn-primary" type="submit">Получить консультацию</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a href="#" class="logo">AURA<span>.</span></a>
+      <span>© 2026 AURA Interior Studio. Все права защищены.</span>
+      <span>Ежедневно с 10:00 до 20:00 • +7 (495) 000-00-00</span>
+    </div>
+  </footer>
+
+  <script>
+    let currentRate = 3800;
+    function updateCalc() {
+      const area = Number(document.getElementById('area-range').value);
+      document.getElementById('area-val').textContent = area;
+      document.getElementById('total-price').textContent = (area * currentRate).toLocaleString('ru-RU') + ' ₽';
+      document.getElementById('est-days').textContent = Math.max(10, Math.round(area * 0.18)) + ' рабочих дней';
+    }
+    function setRate(rate, btn) {
+      currentRate = rate;
+      document.querySelectorAll('.tariff-select .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      updateCalc();
+    }
+    function filterProjects(type, btn) {
+      document.querySelectorAll('.filter-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('#projects-grid .project-card').forEach(card => {
+        card.style.display = (type === 'all' || card.dataset.type === type) ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
